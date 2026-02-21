@@ -1,0 +1,71 @@
+html{
+    display: block;
+}
+
+body {
+    background-color: #1c1c1c;
+    color: #f0f0f0;
+    font-family: 'Inter', sans-serif;
+  }
+  
+  .neumorphic-dark {
+    background-color: #2E2E2E;
+    border-radius: 20px;
+    box-shadow: 10px 10px 20px #1a1a1a, -10px -10px 20px #3d3d3d;
+    color: #f0f0f0;
+  }
+  
+  .neumorphic-inset-dark {
+    background-color: #2E2E2E;
+    border-radius: 20px;
+    box-shadow: inset 10px 10px 20px #1a1a1a, inset -10px -10px 20px #3d3d3d;
+    color: #f0f0f0;
+  }
+  
+  .neumorphic-card-dark {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    width: 300px;
+    text-align: center;
+    background-color: #2E2E2E;
+    border-radius: 20px;
+    box-shadow: 10px 10px 20px #1a1a1a, -10px -10px 20px #3d3d3d;
+    color: #f0f0f0;
+  }
+  
+  .neumorphic-input-dark {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 10px;
+    background: #2E2E2E;
+    box-shadow: inset 5px 5px 10px #1a1a1a, inset -5px -5px 10px #3d3d3d;
+    color: #f0f0f0;
+  }
+  
+  .neumorphic-button-dark {
+    background-color: #2E2E2E;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 20px;
+    box-shadow: 5px 5px 10px #1a1a1a, -5px -5px 10px #3d3d3d;
+    color: #f0f0f0;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10px;
+  }
+  
+
+
+/* .page-center {
+    background-color: #1c1c1c;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  } */
+  

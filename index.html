@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <title>Samptel | Login</title>
+  <!-- <style>
+      @import url('asset/extentions/inter/inter.css');
+      :root {
+      	--tblr-font-sans-serif: 'Inter Var', -apple-system, BlinkMacSystemFont, San Francisco, Segoe UI, Roboto, Helvetica Neue, sans-serif;
+      }
+      body {
+      	font-feature-settings: "cv03", "cv04", "cv11";
+      }
+    </style> -->
+    <link href="index.css" rel="stylesheet" />
+</head>
+
+<body>
+  
+
+      <div class="neumorphic-card-dark">
+        <img src="asset/image/logo.png" style="width:120px; height:80px;" alt="Logo" class="navbar-brand-image">
+        <h1>Login to your account</h1>
+      
+        <label>Username</label>
+        <input type="text" class="neumorphic-input-dark" placeholder="Username">
+      
+        <label>Password</label>
+        <input type="password" class="neumorphic-input-dark" placeholder="Password">
+      
+        <button class="neumorphic-button-dark" id="loginButton" onclick="sendOTP()">
+          <div id="otp-loader" class="spinner-border text-light position-absolute" role="status"
+            style="display: none; width: 1.5rem; height: 1.5rem;"></div>
+          <span id="login-text">Login</span>
+        </button>
+      </div>
+    
+    
+</body>
+
+</html>
